@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>TOFEPROT — Cobalto · Nutrición deportiva</title>
+<meta name="description" content="Compará las creatinas y el pre-entreno de TOFEPROT por marca, precio y porciones.">
+<link rel="icon" href="assets/tp.svg">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tienda.css">
+<script defer src="tienda.js"></script>
+</head>
+<body id="inicio">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="icons" aria-hidden="true">
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.7"/><path d="m16.3 16.3 5 5"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12.4C-1.6 6.6 6 .1 11 5.1l1 1 1-1C18 .1 25.6 6.6 20.4 12.4Z"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7.5h16L21 21H3zM8.5 9V6a3.5 3.5 0 1 1 7 0v3"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 5.5h20M2 12h20M2 18.5h20"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20V9h5v11zM15 20V4h5v16z"/></symbol>
+</svg>
+<a class="skip" href="#productos">Ir a los productos</a>
+<header>
+<div class="wrap toolbar">
+  <button class="tool mobileMenu" data-dialog="menu" aria-label="Abrir menú"><svg><use href="#menu"/></svg></button>
+  <a class="brand" href="#inicio" aria-label="Tofeprot, inicio"><img src="assets/02-impulso.svg" width="686" height="104" alt="TOFEPROT"></a>
+  <nav aria-label="Principal">
+   <a class="current" href="#inicio">Inicio</a>
+   <div class="drop">
+    <button aria-expanded="false" aria-controls="types">Productos<svg><use href="#chevron"/></svg></button>
+    <div class="list" id="types" hidden>
+      <button data-filter="all">Todos los productos</button>
+      <button data-filter="creatina">Creatinas</button>
+      <button data-filter="pre">Pre-entrenos</button>
+    </div>
+   </div>
+   <div class="drop">
+    <button aria-expanded="false" aria-controls="brands">Marcas<svg><use href="#chevron"/></svg></button>
+    <div class="list" id="brands" hidden></div>
+   </div>
+   <button data-offer>Promo</button>
+   <button data-dialog="compare">Comparar</button>
+   <a href="#ayuda">Ayuda</a>
+  </nav>
+  <div class="tools">
+    <button class="tool" data-dialog="search" aria-label="Buscar productos"><svg><use href="#search"/></svg></button>
+    <button class="tool" data-dialog="saved" aria-label="Mis favoritos"><svg><use href="#heart"/></svg><i id="favDot" hidden></i></button>
+    <button class="tool" data-dialog="cart" aria-label="Carrito"><svg><use href="#bag"/></svg><span id="counter">0</span></button>
+  </div>
+</div>
+</header>
+<main>
+  <section class="hero" aria-label="Selección TOFEPROT" aria-roledescription="carrusel" data-slide="0">
+   <div class="art" aria-hidden="true">
+    <div class="tramado"></div>
+    <div class="carriles"></div>
+    <div class="atleta">
+      <img class="portada-atleta" src="assets/portada-rack-tp.webp" alt="" fetchpriority="high" width="2494" height="1664">
+      <img class="atleta-secundaria" src="assets/levante.webp" alt="" width="2048" height="3072">
+    </div>
+    <div class="recorte">
+      <img class="barra" src="assets/agarre.webp" alt="" width="1280" height="1919">
+      <img class="remo" src="assets/remo.webp" alt="" width="1440" height="2160" fetchpriority="low">
+    </div>
+    <div class="marcas-pista"></div>
+    <div class="numero-serie" id="serie">01</div>
+    <div class="packshots"></div>
+   </div>
+   <div class="wrap stage">
+    <div class="message" aria-live="off" aria-atomic="true">
+      <p class="eyebrow"><span id="kicker">Nutrición deportiva</span></p>
+      <h1><span>Entrená</span> <em>Superate</em></h1>
+      <div id="offerPrice" hidden></div>
+      <button class="primary" id="explore" data-filter="all"><span>Ver productos</span><svg><use href="#arrow"/></svg></button>
+    </div>
+    <div class="controls" role="group" aria-label="Controles del carrusel">
+      <span class="meter" aria-hidden="true"></span>
+      <button id="rotation" aria-label="Pausar carrusel" title="Pausar carrusel"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+      <button aria-label="Anterior" data-step="-1"><svg class="back"><use href="#arrow"/></svg></button>
+      <button aria-label="Siguiente" data-step="1"><svg><use href="#arrow"/></svg></button>
+    </div>
+   </div>
+  </section>
+  <div class="marcas" role="group" aria-label="Filtrar el catálogo por marca">
+   <div class="wrap">
+    <button data-filter="star" aria-pressed="false"><img src="assets/marca-star.webp" alt="Star Nutrition"></button>
+    <i aria-hidden="true"></i>
+    <button data-filter="gold" aria-pressed="false"><img src="assets/marca-gold.webp" alt="Gold Nutrition"></button>
+    <i aria-hidden="true"></i>
+    <button data-filter="psy" aria-pressed="false"><img src="assets/marca-psy.webp" alt="Insane Labz"></button>
+   </div>
+  </div>
+  <section class="wrap catalog" id="productos" aria-labelledby="productTitle">
+    <div class="catalog-bar">
+      <h2 id="productTitle">Suplementos</h2>
+      <div class="filters" role="group" aria-label="Filtrar productos">
+        <button data-filter="all" aria-pressed="true">Todos</button>
+        <button data-filter="creatina" aria-pressed="false">Creatinas</button>
+        <button data-filter="pre" aria-pressed="false">Pre-entrenos</button>
+      </div>
+    </div>
+    <div id="brandFilter" hidden></div>
+    <div class="cards" id="grid" aria-live="polite"></div>
+  </section>
+  <section class="compareBanner wrap">
+    <div>
+     <p class="eyebrow">Comparador</p>
+     <h2>¿Cuál elegís?</h2>
+     <p>Compará las porciones y el precio de cada producto.</p>
+     <button class="primary white" data-dialog="compare">Comparar productos <svg><use href="#arrow"/></svg></button>
+    </div>
+  </section>
+  <section class="wrap faq" id="ayuda">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+     <details><summary>¿Cómo comparo las dos creatinas?</summary><p>Ambas vienen en envases de 300 g y rinden 60 porciones. En el <button class="link" data-dialog="compare">comparador</button> podés ver el precio por porción de cada una.</p></details>
+     <details><summary>¿En qué moneda están los precios?</summary><p>Todos los precios están en pesos argentinos (ARS). El precio tachado corresponde al de lista. El carrito ya incluye los descuentos.</p></details>
+     <details><summary>¿Dónde encuentro mis favoritos?</summary><p>Tocá el corazón del producto para guardarlo y abrí <button class="link" data-dialog="saved">Favoritos</button> en la barra superior. Se guardan en este navegador.</p></details>
+     <details><summary>¿Puedo hacer un pedido?</summary><p>Esta tienda está en modo de prueba. Podés armar un carrito y revisar el total. Los pedidos y pagos están deshabilitados.</p></details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+<a class="brand" href="#inicio" aria-label="Tofeprot, volver arriba"><img src="assets/02-impulso.svg" width="686" height="104" alt="TOFEPROT"></a>
+<small>Precios en ARS · Tienda de prueba</small>
+<a class="toTop" href="#inicio">Volver arriba <svg><use href="#arrow"/></svg></a>
+</div></footer>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<noscript>Activá JavaScript para ver los productos de la tienda.</noscript>
+</body>
+</html>
