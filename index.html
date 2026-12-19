@@ -1,760 +1,139 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Tofeprot - Suplementación deportiva en Argentina. Explorá nuestro catálogo y conocé nuestras dos identidades: Berserker e Iluminado.">
-    <title>Tofeprot - Suplementos Deportivos | Catálogo Oficial</title>
-    
-    <!-- Favicons -->
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
-    <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png">
-    <link rel="apple-touch-icon" href="assets/images/favicon.png">
-    <meta name="theme-color" content="#060408">
-
-    <!-- Open Graph / Redes Sociales & WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Tofeprot - Suplementos Deportivos | Catálogo Oficial">
-    <meta property="og:description" content="Explorá el catálogo de suplementación deportiva Tofeprot. Elegí tu facción: Berserker o Iluminado.">
-    <meta property="og:image" content="assets/images/logo-oscuridad.png">
-    <meta property="og:locale" content="es_AR">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tofeprot - Suplementación Deportiva">
-    <meta name="twitter:description" content="Catálogo de suplementación deportiva Tofeprot. Elegí tu facción: Berserker o Iluminado.">
-    <meta name="twitter:image" content="assets/images/logo-oscuridad.png">
-
-    <link rel="preload" as="image" href="assets/images/hero-cathedral-berserker.webp" type="image/webp">
-    <link rel="preload" as="image" href="assets/images/hero-cathedral-iluminado.webp" type="image/webp">
-    <link rel="preload" as="image" href="assets/images/logo-wordmark-oscuridad.png?v=3.0" type="image/png">
-    <link rel="preload" as="image" href="assets/images/logo-wordmark-luz.png?v=3.0" type="image/png">
-    <link rel="stylesheet" href="css/styles.css?v=7.0">
-
-    <!-- Pre-detección de bando guardado: portada dual permanente activa desde el ingreso -->
-    <script>
-        (function() {
-            try {
-                var saved = localStorage.getItem('tofeprot_side');
-                document.documentElement.className = saved === 'light' ? 'theme-light' : 'theme-dark';
-                var style = document.createElement('style');
-                style.id = 'gatewayPreHide';
-                style.textContent = '#gatewayScreen { display: none !important; visibility: hidden !important; opacity: 0 !important; }';
-                document.head.appendChild(style);
-            } catch (e) {}
-        })();
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>TOFEPROT — Cobalto · Nutrición deportiva</title>
+<meta name="description" content="Compará las creatinas y el pre-entreno de TOFEPROT por marca, precio y porciones.">
+<link rel="icon" href="assets/tp.svg">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tienda.css">
+<script defer src="tienda.js"></script>
 </head>
-<body class="theme-dark">
-
-    <!-- ========================================== -->
-    <!-- OVERLAY CINEMÁTICO DE CAMBIO DE BANDO      -->
-    <!-- ========================================== -->
-    <div id="sideTransitionOverlay" class="side-transition-overlay" aria-hidden="true">
-        <div class="portal-transition-core">
-            <span class="portal-rune-name" id="portalRuneName">CAMBIANDO BANDO</span>
-        </div>
+<body id="inicio">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="icons" aria-hidden="true">
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.7"/><path d="m16.3 16.3 5 5"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12.4C-1.6 6.6 6 .1 11 5.1l1 1 1-1C18 .1 25.6 6.6 20.4 12.4Z"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7.5h16L21 21H3zM8.5 9V6a3.5 3.5 0 1 1 7 0v3"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 5.5h20M2 12h20M2 18.5h20"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20V9h5v11zM15 20V4h5v16z"/></symbol>
+</svg>
+<a class="skip" href="#productos">Ir a los productos</a>
+<header>
+<div class="wrap toolbar">
+  <button class="tool mobileMenu" data-dialog="menu" aria-label="Abrir menú"><svg><use href="#menu"/></svg></button>
+  <a class="brand" href="#inicio" aria-label="Tofeprot, inicio"><img src="assets/02-impulso.svg" width="686" height="104" alt="TOFEPROT"></a>
+  <nav aria-label="Principal">
+   <a class="current" href="#inicio">Inicio</a>
+   <div class="drop">
+    <button aria-expanded="false" aria-controls="types">Productos<svg><use href="#chevron"/></svg></button>
+    <div class="list" id="types" hidden>
+      <button data-filter="all">Todos los productos</button>
+      <button data-filter="creatina">Creatinas</button>
+      <button data-filter="pre">Pre-entrenos</button>
     </div>
-
-    <!-- ========================================== -->
-    <!-- ATMÓSFERA Y FONDOS CINEMÁTICOS (3D DEPTH)   -->
-    <!-- ========================================== -->
-    <div class="cinematic-atmosphere" aria-hidden="true">
-        <div class="cinematic-grain"></div>
+   </div>
+   <div class="drop">
+    <button aria-expanded="false" aria-controls="brands">Marcas<svg><use href="#chevron"/></svg></button>
+    <div class="list" id="brands" hidden></div>
+   </div>
+   <button data-offer>Promo</button>
+   <button data-dialog="compare">Comparar</button>
+   <a href="#ayuda">Ayuda</a>
+  </nav>
+  <div class="tools">
+    <button class="tool" data-dialog="search" aria-label="Buscar productos"><svg><use href="#search"/></svg></button>
+    <button class="tool" data-dialog="saved" aria-label="Mis favoritos"><svg><use href="#heart"/></svg><i id="favDot" hidden></i></button>
+    <button class="tool" data-dialog="cart" aria-label="Carrito"><svg><use href="#bag"/></svg><span id="counter">0</span></button>
+  </div>
+</div>
+</header>
+<main>
+  <section class="hero" aria-label="Selección TOFEPROT" aria-roledescription="carrusel" data-slide="0">
+   <div class="art" aria-hidden="true">
+    <div class="tramado"></div>
+    <div class="carriles"></div>
+    <div class="atleta">
+      <img class="portada-atleta" src="assets/portada-rack-tp.webp" alt="" fetchpriority="high" width="2494" height="1664">
+      <img class="atleta-secundaria" src="assets/levante.webp" alt="" width="2048" height="3072">
     </div>
-
-    <!-- ========================================== -->
-    <!-- 1. PANTALLA DE SELECCIÓN INICIAL (GATEWAY)  -->
-    <!-- ========================================== -->
-    <div id="gatewayScreen" class="gateway-screen">
-        <!-- Fondo ambiental sutil -->
-        <div class="gateway-backdrop-blur"></div>
-        <div class="gateway-ambient-glow glow-left"></div>
-        <div class="gateway-ambient-glow glow-right"></div>
-
-        <!-- Escenario de Selección de Bando (Pantalla Completa Inmersiva) -->
-        <div class="gateway-stage" id="gatewayStage">
-            <!-- Interior del Cartel -->
-            <div class="gateway-interior">
-                <div class="gateway-interior-split">
-                    <!-- Opción 1: BERSERKER -->
-                    <div class="gateway-chamber chamber-dark" 
-                         onmouseenter="setGatewayHover('dark')" 
-                         onmouseleave="clearGatewayHover()" 
-                         ontouchstart="setGatewayHover('dark')"
-                         onclick="selectSide('dark')">
-                        <div class="mobile-chamber-header">
-                            <img src="assets/images/logo-oscuridad.png" alt="Berserker" class="mobile-chamber-logo">
-                            <span class="mobile-chamber-sub">CATEDRAL DEL PODER INTERIOR • VITRALES Y PIEDRA NEGRA</span>
-                        </div>
-                        <button class="btn-chamber btn-chamber-dark" onclick="event.stopPropagation(); selectSide('dark');">
-                            <span>BERSERKER</span>
-                        </button>
-                    </div>
-
-                    <!-- Divisor exclusivo para versión móvil vertical -->
-                    <div class="mobile-gateway-divider">
-                        <span>ELEGÍ TU BANDO</span>
-                    </div>
-
-                    <!-- Opción 2: ILUMINADO -->
-                    <div class="gateway-chamber chamber-light" 
-                         onmouseenter="setGatewayHover('light')" 
-                         onmouseleave="clearGatewayHover()" 
-                         ontouchstart="setGatewayHover('light')"
-                         onclick="selectSide('light')">
-                        <div class="mobile-chamber-header">
-                            <img src="assets/images/logo-luz.png" alt="Iluminado" class="mobile-chamber-logo">
-                            <span class="mobile-chamber-sub">SANTUARIO DE LA GLORIFICACIÓN • MÁRMOL Y ORO</span>
-                        </div>
-                        <button class="btn-chamber btn-chamber-light" onclick="event.stopPropagation(); selectSide('light');">
-                            <span>ILUMINADO</span>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <div class="recorte">
+      <img class="barra" src="assets/agarre.webp" alt="" width="1280" height="1919">
+      <img class="remo" src="assets/remo.webp" alt="" width="1440" height="2160" fetchpriority="low">
     </div>
-
-    <!-- ========================================== -->
-    <!-- 2. POP-UP EMAIL (PAUSADO EN SAFE MODE)     -->
-    <!-- ========================================== -->
-    <div id="unlockModal" class="unlock-modal-overlay" hidden aria-hidden="true" style="display: none;">
-        <div class="unlock-modal-content">
-            <button type="button" class="close-unlock-btn" onclick="closeUnlockModal()">✕</button>
-            <h2>Beneficios en Actualización</h2>
-            <p>Las promociones por correo electrónico están temporalmente pausadas mientras actualizamos nuestros canales oficiales.</p>
-            <button type="button" class="submit-btn" onclick="closeUnlockModal()">Entendido</button>
-        </div>
+    <div class="marcas-pista"></div>
+    <div class="numero-serie" id="serie">01</div>
+    <div class="packshots"></div>
+   </div>
+   <div class="wrap stage">
+    <div class="message" aria-live="off" aria-atomic="true">
+      <p class="eyebrow"><span id="kicker">Nutrición deportiva</span></p>
+      <h1><span>Entrená</span> <em>Superate</em></h1>
+      <div id="offerPrice" hidden></div>
+      <button class="primary" id="explore" data-filter="all"><span>Ver productos</span><svg><use href="#arrow"/></svg></button>
     </div>
-
-    <!-- ========================================== -->
-    <!-- PANEL / DRAWER DE NAVEGACIÓN LATERAL       -->
-    <!-- ========================================== -->
-    <div id="navDrawerBackdrop" class="nav-drawer-backdrop" onclick="closeNavDrawer()" aria-hidden="true"></div>
-
-    <aside id="navDrawerPanel" class="nav-drawer-panel" aria-label="Menú principal de navegación">
-        <div class="nav-drawer-header">
-            <div class="drawer-brand">
-                <span class="drawer-brand-title">TOFEPROT</span>
-                <span class="drawer-brand-sub">Navegación</span>
-            </div>
-            <button class="nav-drawer-close" onclick="closeNavDrawer()" aria-label="Cerrar menú">✕</button>
-        </div>
-
-        <div class="nav-drawer-body">
-            <!-- BUSCADOR UNIFICADO -->
-            <div class="drawer-search-box">
-                <input type="text" id="searchInput" placeholder="Buscar suplemento..." oninput="filterProducts()">
-            </div>
-
-            <!-- ENLACES DE NAVEGACIÓN -->
-            <nav class="drawer-nav-menu">
-                <a class="drawer-nav-item" onclick="window.scrollTo({top:0, behavior:'smooth'}); closeNavDrawer();">
-                    <span class="drawer-item-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
-                    </span>
-                    <span class="drawer-item-text">INICIO · LAS DOS IGLESIAS</span>
-                    <span class="drawer-item-arrow">→</span>
-                </a>
-                <a class="drawer-nav-item" onclick="scrollToProducts(); closeNavDrawer();">
-                    <span class="drawer-item-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                    </span>
-                    <span class="drawer-item-text">CATÁLOGO DE PRODUCTOS</span>
-                    <span class="drawer-item-arrow">→</span>
-                </a>
-                <a class="drawer-nav-item" onclick="document.getElementById('philosophySection').scrollIntoView({behavior:'smooth'}); closeNavDrawer();">
-                    <span class="drawer-item-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
-                    </span>
-                    <span class="drawer-item-text">FILOSOFÍA DE LOS CAMINOS</span>
-                    <span class="drawer-item-arrow">→</span>
-                </a>
-                <a class="drawer-nav-item drawer-raffle-item" onclick="document.getElementById('faqAccordion').scrollIntoView({behavior:'smooth'}); closeNavDrawer();">
-                    <span class="drawer-item-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                    </span>
-                    <span class="drawer-item-text">ESTADO DE COMPRA Y FAQ</span>
-                    <span class="drawer-item-arrow">→</span>
-                </a>
-                <a class="drawer-nav-item drawer-cart-item" onclick="toggleCart(); closeNavDrawer();">
-                    <span class="drawer-item-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                    </span>
-                    <span class="drawer-item-text">LISTA DE CONSULTA</span>
-                    <span class="drawer-cart-badge-inner" id="cartCount" style="display: none;">0</span>
-                </a>
-            </nav>
-
-            <!-- ACCIONES ADICIONALES (SONIDO & CUENTA) -->
-            <div class="drawer-footer-actions">
-                <div class="drawer-sound-row">
-                    <span>Efectos Sonoros</span>
-                    <button id="soundToggleBtn" class="sound-toggle-btn" onclick="toggleSound()" title="Efectos de sonido (Activar/Silenciar)" aria-label="Activar o silenciar sonido">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
-                    </button>
-                </div>
-
-                <div class="drawer-auth-row">
-                    <button class="auth-btn drawer-auth-btn safe-mode-auth-btn" id="authBtn" onclick="toggleAuthModal(); closeNavDrawer();">CUENTAS (PRÓXIMAMENTE)</button>
-                    <div id="userProfileBtn" class="drawer-profile-btn" style="display: none;" aria-hidden="true"></div>
-                </div>
-            </div>
-        </div>
-    </aside>
-
-    <!-- ========================================== -->
-    <!-- 5. PERFIL DE USUARIO (DESACTIVADO SAFE MODE) -->
-    <!-- ========================================== -->
-    <div id="userProfile" class="user-profile" style="display: none;" aria-hidden="true"></div>
-
-    <!-- ========================================== -->
-    <!-- 6. ESCENA CINEMATOGRÁFICA INTEGRADA (03C)  -->
-    <!-- ========================================== -->
-    <section class="hero hero-editorial hero-dual hero-cinematic" id="dualHeroSection" data-active-side="dark">
-        <!-- HEADER DE UNA SOLA LÍNEA INTEGRADO EN LA ESCENA -->
-        <header class="cinematic-topbar" id="mainHeader">
-            <div class="cinematic-topbar-left">
-                <button type="button" class="cinematic-menu-trigger" onclick="toggleNavDrawer()" aria-label="Abrir menú de navegación">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <line x1="3" y1="6" x2="21" y2="6"></line>
-                        <line x1="3" y1="12" x2="21" y2="12"></line>
-                        <line x1="3" y1="18" x2="21" y2="18"></line>
-                    </svg>
-                    <span>MENÚ</span>
-                </button>
-                <nav class="cinematic-nav-links" aria-label="Navegación principal">
-                    <button type="button" class="cinematic-nav-link" onclick="window.scrollTo({top:0, behavior:'smooth'})">Inicio</button>
-                    <button type="button" class="cinematic-nav-link" onclick="scrollToProducts()">Productos</button>
-                    <button type="button" class="cinematic-nav-link" onclick="document.getElementById('philosophySection').scrollIntoView({behavior:'smooth'})">Filosofía</button>
-                    <button type="button" class="cinematic-nav-link" onclick="document.getElementById('faqAccordion').scrollIntoView({behavior:'smooth'})">FAQ</button>
-                </nav>
-            </div>
-
-            <div class="cinematic-topbar-right">
-                <div class="cinematic-safemode-indicator" role="status">
-                    <span class="safemode-dot" aria-hidden="true"></span>
-                    <span class="safemode-text">SAFE MODE · Pedidos temporalmente pausados</span>
-                </div>
-
-                <div class="cinematic-utility-actions" role="region" aria-label="Accesos de usuario y lista de consulta">
-                    <button type="button" class="cinematic-icon-btn" onclick="toggleAuthModal()" aria-label="Información de cuentas de usuario" title="Cuentas de usuario (Próximamente)">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                            <circle cx="12" cy="7" r="4"></circle>
-                        </svg>
-                    </button>
-                    <button type="button" class="cinematic-icon-btn cinematic-cart-btn" onclick="toggleCart()" aria-label="Abrir lista de consulta" title="Lista de consulta">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="9" cy="21" r="1"></circle>
-                            <circle cx="20" cy="21" r="1"></circle>
-                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
-                        </svg>
-                        <span class="floating-cart-count" id="floatingCartBadge" style="display: none;">0</span>
-                    </button>
-                </div>
-            </div>
-        </header>
-
-        <!-- CAPAS ESCENOGRÁFICAS DE LA CATEDRAL DUAL -->
-        <div class="dual-hero-backdrops cinematic-scene-stage" id="cinematicSceneStage" aria-hidden="true">
-            <!-- Plano 1: Templos simultáneos unidos en el eje central -->
-            <div class="dual-backdrop-pane pane-berserker" id="backdropPaneBerserker">
-                <img id="heroBgBerserker" class="dual-backdrop-img" src="assets/images/hero-cathedral-berserker.webp" alt="Catedral Berserker Tofeprot — grandes vitrales violetas y piedra negra" fetchpriority="high" decoding="async">
-                <div class="dual-pane-scrim scrim-berserker"></div>
-            </div>
-            <div class="dual-backdrop-pane pane-iluminado" id="backdropPaneIluminado">
-                <img id="heroBgIluminado" class="dual-backdrop-img" src="assets/images/hero-cathedral-iluminado.webp" alt="Santuario Iluminado Tofeprot — mármol marfil, detalles dorados y grandes ventanales" fetchpriority="high" decoding="async">
-                <div class="dual-pane-scrim scrim-iluminado"></div>
-            </div>
-
-            <!-- Plano 2: Haces de luz volumétricos desde los vitrales -->
-            <div class="cinematic-godrays rays-berserker"></div>
-            <div class="cinematic-godrays rays-iluminado"></div>
-
-            <!-- Plano 3: Estandartes arquitectónicos verticales en las columnas laterales -->
-            <div class="cinematic-banner banner-berserker-outer"></div>
-            <div class="cinematic-banner banner-berserker-inner"></div>
-            <div class="cinematic-banner banner-iluminado-inner"></div>
-            <div class="cinematic-banner banner-iluminado-outer"></div>
-
-            <!-- Plano 4: Nichos/pedestales escultóricos laterales y braseros encendidos -->
-            <div class="cinematic-statue-wing wing-berserker" data-asset-slot="statue-berserker.webp">
-                <div class="statue-pedestal pedestal-berserker"></div>
-                <div class="brazier-flame flame-berserker"></div>
-            </div>
-            <div class="cinematic-statue-wing wing-iluminado" data-asset-slot="statue-iluminado.webp">
-                <div class="statue-pedestal pedestal-iluminado"></div>
-                <div class="brazier-flame flame-iluminado"></div>
-            </div>
-
-            <!-- Plano 5: Altar/eje central compartido y piso de piedra con reflejo -->
-            <div class="dual-hero-seam cinematic-altar-axis" id="dualHeroSeam">
-                <div class="altar-central-spire"></div>
-                <div class="altar-steps-base"></div>
-            </div>
-            <div class="cinematic-stone-floor"></div>
-
-            <!-- Plano 6: Neblina atmosférica lenta y partículas de polvo en haces de luz -->
-            <div class="cinematic-mist-layer mist-front"></div>
-            <div class="cinematic-dust-motes"></div>
-        </div>
-
-        <!-- CONTENIDO INTEGRADO EN EL ESCENARIO -->
-        <div class="hero-editorial-container dual-hero-container cinematic-hero-content">
-            <!-- IDENTIDAD CENTRAL: Único wordmark original + lemas institucionales -->
-            <div class="dual-hero-center-brand cinematic-brand-crown">
-                <button type="button" class="hero-img-wrapper hero-logo-interactive-stage" id="heroLogoStage" onclick="triggerLogoSideSwitch(event)" aria-label="Alternar facción activa entre Berserker e Iluminado (actual: Berserker)" title="Alternar facción (Berserker / Iluminado)">
-                    <span class="hero-logo-aura-back" aria-hidden="true"></span>
-                    <span class="hero-logo-heartbeat-core" id="heroLogoCore">
-                        <img id="heroLogoImg" src="assets/images/logo-wordmark-oscuridad.png?v=3.0" alt="Tofeprot Logotipo Oficial" class="hero-main-img">
-                        <img id="heroLogoGhost" src="assets/images/logo-wordmark-luz.png?v=3.0" alt="" aria-hidden="true" class="hero-main-img hero-logo-ghost">
-                        <span class="logo-energy-sweep" id="logoEnergySweep" aria-hidden="true"></span>
-                    </span>
-                </button>
-
-                <p class="dual-brand-motto" id="dualBrandMotto">FORJÁ TU PROPIA EVOLUCIÓN</p>
-                <div class="cinematic-motto-divider" aria-hidden="true">
-                    <span class="divider-wing"></span>
-                    <span class="divider-diamond"></span>
-                    <span class="divider-wing"></span>
-                </div>
-                <p class="dual-brand-submotto" id="dualBrandSubmotto">DOS CAMINOS. UNA MISMA DETERMINACIÓN.</p>
-            </div>
-
-            <!-- DOS PLACAS ORNAMENTALES EN RELIEVE (ÚNICO SELECTOR POR FACCIÓN) -->
-            <div class="dual-hero-chambers cinematic-plaques-stage" role="group" aria-label="Caminos de facción Tofeprot">
-                <!-- PLACA ORNAMENTAL IZQUIERDA: BERSERKER -->
-                <button type="button" class="ornamental-plaque plaque-berserker is-selected" id="dualPanelBerserker" onclick="chooseFaction('dark')" aria-pressed="true">
-                    <span class="plaque-pedestal-glow" aria-hidden="true"></span>
-                    <span class="plaque-stone-surface" aria-hidden="true"></span>
-                    <svg class="plaque-filigree-svg" viewBox="0 0 520 136" preserveAspectRatio="none" aria-hidden="true">
-                        <polygon class="filigree-outer" points="20,2 500,2 518,20 518,116 500,134 20,134 2,116 2,20"/>
-                        <polygon class="filigree-inner" points="26,9 494,9 511,26 511,110 494,127 26,127 9,110 9,26"/>
-                        <line class="filigree-accent" x1="64" y1="9" x2="456" y2="9"/>
-                        <line class="filigree-accent" x1="64" y1="127" x2="456" y2="127"/>
-                        <polygon class="filigree-node" points="20,68 30,58 40,68 30,78"/>
-                        <polygon class="filigree-node" points="480,68 490,58 500,68 490,78"/>
-                    </svg>
-                    <span class="plaque-border-shimmer" aria-hidden="true"></span>
-                    <span class="plaque-inscription">
-                        <span class="plaque-faction-name">BERSERKER</span>
-                        <span class="plaque-faction-motto" id="heroTitleBerserker">DESATÁ TU <em class="glory-highlight-dark">FUERZA</em></span>
-                    </span>
-                </button>
-
-                <!-- PLACA ORNAMENTAL DERECHA: ILUMINADO -->
-                <button type="button" class="ornamental-plaque plaque-iluminado" id="dualPanelIluminado" onclick="chooseFaction('light')" aria-pressed="false">
-                    <span class="plaque-pedestal-glow" aria-hidden="true"></span>
-                    <span class="plaque-stone-surface" aria-hidden="true"></span>
-                    <svg class="plaque-filigree-svg" viewBox="0 0 520 136" preserveAspectRatio="none" aria-hidden="true">
-                        <polygon class="filigree-outer" points="20,2 500,2 518,20 518,116 500,134 20,134 2,116 2,20"/>
-                        <polygon class="filigree-inner" points="26,9 494,9 511,26 511,110 494,127 26,127 9,110 9,26"/>
-                        <line class="filigree-accent" x1="64" y1="9" x2="456" y2="9"/>
-                        <line class="filigree-accent" x1="64" y1="127" x2="456" y2="127"/>
-                        <polygon class="filigree-node" points="20,68 30,58 40,68 30,78"/>
-                        <polygon class="filigree-node" points="480,68 490,58 500,68 490,78"/>
-                    </svg>
-                    <span class="plaque-border-shimmer" aria-hidden="true"></span>
-                    <span class="plaque-inscription">
-                        <span class="plaque-faction-name">ILUMINADO</span>
-                        <span class="plaque-faction-motto" id="heroTitleIluminado">DOMINÁ TU <em class="glory-highlight-light">DISCIPLINA</em></span>
-                    </span>
-                </button>
-            </div>
-        </div>
-
-        <!-- FRANJA ARQUITECTÓNICA INFERIOR INTEGRADA AL ESCENARIO -->
-        <div class="editorial-marquee dual-info-strip cinematic-architrave-strip" id="dualInfoStrip" role="region" aria-label="Estado comercial del catálogo">
-            <div class="dual-info-strip-inner">
-                <span class="dual-info-item">DOS CAMINOS · UNA MISMA MARCA</span>
-                <span class="marquee-dot" aria-hidden="true">◆</span>
-                <span class="dual-info-item">CATÁLOGO DISPONIBLE EN MODO CONSULTA</span>
-                <span class="marquee-dot" aria-hidden="true">◆</span>
-                <span class="dual-info-item">PEDIDOS ONLINE TEMPORALMENTE PAUSADOS</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 7. ARMERÍA DE SUPLEMENTOS (CATÁLOGO DEBAJO)-->
-    <!-- ========================================== -->
-    <div class="section-wrapper reveal-on-scroll">
-        <section id="productsSection" class="products-section">
-            <div class="editorial-section-header">
-                <h2 class="section-title">Armería de Suplementos</h2>
-                <p class="editorial-subtitle">
-                    Explorá el catálogo de productos disponibles para consulta y armá tu lista estimada. Los pedidos online están temporalmente pausados mientras actualizamos nuestros canales de compra.
-                </p>
-                <div class="armory-highlights-strip" aria-label="Estado del catálogo">
-                    <span class="armory-strip-item"><strong>Catálogo Activo</strong> Para Explorar</span>
-                    <span class="armory-strip-sep" aria-hidden="true">·</span>
-                    <span class="armory-strip-item"><strong>Modo Consulta</strong> Sin Pagos Online</span>
-                    <span class="armory-strip-sep" aria-hidden="true">·</span>
-                    <span class="armory-strip-item"><strong>Canales</strong> En Actualización</span>
-                </div>
-            </div>
-            <div class="safe-mode-banner safe-mode-store-banner" role="status">
-                <span class="safe-mode-badge">AVISO</span>
-                <p class="safe-mode-message"><strong>Los pedidos online están temporalmente pausados mientras actualizamos nuestros canales de compra.</strong> Podés consultar fichas, precios de catálogo y armar tu carrito de referencia.</p>
-            </div>
-            <div class="products-grid" id="tiendaGrid"></div>
-        </section>
+    <div class="controls" role="group" aria-label="Controles del carrusel">
+      <span class="meter" aria-hidden="true"></span>
+      <button id="rotation" aria-label="Pausar carrusel" title="Pausar carrusel"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+      <button aria-label="Anterior" data-step="-1"><svg class="back"><use href="#arrow"/></svg></button>
+      <button aria-label="Siguiente" data-step="1"><svg><use href="#arrow"/></svg></button>
     </div>
-
-    <!-- ========================================== -->
-    <!-- 7.05 SECCIÓN EDITORIAL: LAS DOS FILOSOFÍAS -->
-    <!-- ========================================== -->
-    <div class="section-wrapper philosophy-section-wrapper reveal-on-scroll" id="philosophySection">
-        <section class="philosophy-section" aria-labelledby="philosophySectionTitle">
-            <div class="editorial-section-header philosophy-header">
-                <span class="philosophy-eyebrow">ARQUITECTURA ESPIRITUAL TOFEPROT</span>
-                <h2 class="section-title philosophy-main-title" id="philosophySectionTitle">DOS CAMINOS. UNA MISMA DETERMINACIÓN.</h2>
-                <p class="editorial-subtitle philosophy-lead">
-                    Una misma escala monumental expresada en dos santuarios. Cada facción representa una manera distinta de habitar la disciplina y buscar tu evolución personal.
-                </p>
-            </div>
-
-            <div class="philosophy-grid">
-                <!-- PANEL 1: BERSERKER -->
-                <article class="philosophy-card philosophy-card-berserker is-active-path" id="philosophyCardBerserker">
-                    <div class="philosophy-card-media">
-                        <img src="assets/images/hero-cathedral-berserker.webp" alt="Catedral Berserker con grandes vitrales violetas y piedra negra monumental" loading="lazy" decoding="async">
-                        <div class="philosophy-media-scrim" aria-hidden="true"></div>
-                        <span class="philosophy-temple-badge">ORDEN BERSERKER</span>
-                    </div>
-                    <div class="philosophy-card-body">
-                        <span class="philosophy-kicker">Piedra Negra · Vitrales Violetas · Introspección</span>
-                        <h3 class="philosophy-card-title">Berserker — La catedral del poder interior</h3>
-                        <p class="philosophy-card-copy">
-                            Un templo que representa el viaje hacia adentro: enfrentar tus límites, descubrir tu fuerza y liberar el potencial que llevás dentro.
-                        </p>
-                        <div class="philosophy-attributes" aria-label="Atributos del camino Berserker">
-                            <span class="philosophy-attr-pill">Vitrales Góticos Púrpura</span>
-                            <span class="philosophy-attr-pill">Piedra Negra y Hierro</span>
-                            <span class="philosophy-attr-pill">Despertar del Poder</span>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- PANEL 2: ILUMINADO -->
-                <article class="philosophy-card philosophy-card-iluminado" id="philosophyCardIluminado">
-                    <div class="philosophy-card-media">
-                        <img src="assets/images/hero-cathedral-iluminado.webp" alt="Santuario Iluminado de mármol blanco, detalles dorados y grandes ventanales solares" loading="lazy" decoding="async">
-                        <div class="philosophy-media-scrim" aria-hidden="true"></div>
-                        <span class="philosophy-temple-badge">ORDEN ILUMINADO</span>
-                    </div>
-                    <div class="philosophy-card-body">
-                        <span class="philosophy-kicker">Mármol Marfil · Oro · Elevación</span>
-                        <h3 class="philosophy-card-title">Iluminado — El santuario de la glorificación</h3>
-                        <p class="philosophy-card-copy">
-                            Un santuario que representa la elevación constante: disciplina, constancia y la búsqueda consciente de una mejor versión de vos mismo.
-                        </p>
-                        <div class="philosophy-attributes" aria-label="Atributos del camino Iluminado">
-                            <span class="philosophy-attr-pill">Mármol Blanco y Oro</span>
-                            <span class="philosophy-attr-pill">Ventanales y Luz Solar</span>
-                            <span class="philosophy-attr-pill">Superación Personal</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
+   </div>
+  </section>
+  <div class="marcas" role="group" aria-label="Filtrar el catálogo por marca">
+   <div class="wrap">
+    <button data-filter="star" aria-pressed="false"><img src="assets/marca-star.webp" alt="Star Nutrition"></button>
+    <i aria-hidden="true"></i>
+    <button data-filter="gold" aria-pressed="false"><img src="assets/marca-gold.webp" alt="Gold Nutrition"></button>
+    <i aria-hidden="true"></i>
+    <button data-filter="psy" aria-pressed="false"><img src="assets/marca-psy.webp" alt="Insane Labz"></button>
+   </div>
+  </div>
+  <section class="wrap catalog" id="productos" aria-labelledby="productTitle">
+    <div class="catalog-bar">
+      <h2 id="productTitle">Suplementos</h2>
+      <div class="filters" role="group" aria-label="Filtrar productos">
+        <button data-filter="all" aria-pressed="true">Todos</button>
+        <button data-filter="creatina" aria-pressed="false">Creatinas</button>
+        <button data-filter="pre" aria-pressed="false">Pre-entrenos</button>
+      </div>
     </div>
-
-    <!-- ========================================== -->
-    <!-- 7.1 BARRA DE ESTADO & TRANSPARENCIA        -->
-    <!-- ========================================== -->
-    <section class="trust-bar-section">
-        <div class="trust-bar-grid">
-            <div class="trust-item">
-                <div class="trust-icon">
-                    <svg class="svg-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
-                </div>
-                <div class="trust-text">
-                    <h4>Compras en Pausa Temporal</h4>
-                    <p>Estamos actualizando nuestros canales de compra y medios de pago.</p>
-                </div>
-            </div>
-            <div class="trust-item">
-                <div class="trust-icon">
-                    <svg class="svg-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
-                </div>
-                <div class="trust-text">
-                    <h4>Datos Bancarios en Validación</h4>
-                    <p>No aceptamos transferencias ni cobros online hasta confirmar datos oficiales.</p>
-                </div>
-            </div>
-            <div class="trust-item">
-                <div class="trust-icon">
-                    <svg class="svg-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
-                </div>
-                <div class="trust-text">
-                    <h4>Envíos y Condiciones</h4>
-                    <p>Tarifas y logística en verificación antes de reactivar pedidos.</p>
-                </div>
-            </div>
-            <div class="trust-item">
-                <div class="trust-icon">
-                    <svg class="svg-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
-                </div>
-                <div class="trust-text">
-                    <h4>Catálogo en Modo Consulta</h4>
-                    <p>Revisá precios, presentaciones y fichas técnicas sin compromiso.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 7.5 PROMOCIONES Y RULETA (PAUSA SAFE MODE) -->
-    <!-- ========================================== -->
-    <div class="section-wrapper raffle-band-wrapper reveal-on-scroll" id="sorteoSection">
-        <section class="raffle-section" aria-labelledby="raffleSectionTitle">
-            <div class="raffle-unified-card safe-mode-card-layout" id="raffleWheelStage">
-                <div class="safe-mode-panel-main">
-                    <span class="safe-mode-pill">SAFE MODE · PROMOCIONES EN PAUSA</span>
-                    <h2 class="raffle-unified-title" id="raffleSectionTitle">Ruleta y Beneficios en Actualización</h2>
-                    <p class="raffle-unified-subtitle">
-                        Las dinámicas promocionales, cupones por email, descuentos combinados y sorteos se encuentran temporalmente desactivados mientras confirmamos stock, condiciones comerciales y canales oficiales de cobro y envío.
-                    </p>
-                    <div class="safe-mode-highlights">
-                        <div class="safe-mode-highlight-item">
-                            <strong>Catálogo Disponible</strong>
-                            <span>Podés consultar fórmulas, tablas nutricionales, sabores y precios de lista.</span>
-                        </div>
-                        <div class="safe-mode-highlight-item">
-                            <strong>Sin Captura de Datos</strong>
-                            <span>No recopilamos emails ni prometemos premios o descuentos sin verificación.</span>
-                        </div>
-                    </div>
-                    <div class="safe-mode-panel-actions">
-                        <button type="button" class="hero-btn-primary" onclick="scrollToProducts()">Explorar Catálogo</button>
-                        <button type="button" class="hero-btn-secondary" onclick="openTransferModal()">Estado de Contacto</button>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <div id="brandFilter" hidden></div>
+    <div class="cards" id="grid" aria-live="polite"></div>
+  </section>
+  <section class="compareBanner wrap">
+    <div>
+     <p class="eyebrow">Comparador</p>
+     <h2>¿Cuál elegís?</h2>
+     <p>Compará las porciones y el precio de cada producto.</p>
+     <button class="primary white" data-dialog="compare">Comparar productos <svg><use href="#arrow"/></svg></button>
     </div>
-
-    <!-- ========================================== -->
-    <!-- 10. TESTIMONIOS (OCULTOS EN SAFE MODE)     -->
-    <!-- ========================================== -->
-    <!-- .pr-wall temporalmente oculta hasta contar con reseñas verificadas y autorizadas -->
-
-    <!-- ========================================== -->
-    <!-- 10.1 PREGUNTAS FRECUENTES (FAQ)            -->
-    <!-- ========================================== -->
-    <div class="section-wrapper reveal-on-scroll" style="padding-bottom: 3rem;">
-        <section class="faq-section">
-            <h2 class="section-title" style="margin-top: 0; margin-bottom: 0.5rem;">Preguntas Frecuentes</h2>
-            <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">Información clara sobre el estado actual del sitio, catálogo y modo consulta.</p>
-            
-            <div class="faq-accordion" id="faqAccordion">
-                <div class="faq-item active">
-                    <div class="faq-header" onclick="toggleFaq(this)">
-                        <div class="faq-title">
-                            ¿Por qué están pausados los pedidos online?
-                        </div>
-                        <span class="faq-icon-toggle">+</span>
-                    </div>
-                    <div class="faq-body">
-                        Los pedidos online están temporalmente pausados mientras actualizamos nuestros canales de compra, integración de pagos real y datos comerciales oficiales. Podés recorrer el catálogo y armar tu lista en modo consulta.
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-header" onclick="toggleFaq(this)">
-                        <div class="faq-title">
-                            ¿Están habilitados los pagos, descuentos o la ruleta?
-                        </div>
-                        <span class="faq-icon-toggle">+</span>
-                    </div>
-                    <div class="faq-body">
-                        No por el momento. Los cobros online, transferencias bancarias, cuentas de usuario, cupones y la Ruleta Psychotic se encuentran desactivados temporalmente para garantizar condiciones verificadas antes de habilitar ventas.
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-header" onclick="toggleFaq(this)">
-                        <div class="faq-title">
-                            ¿Cómo funcionarán los envíos y datos de contacto?
-                        </div>
-                        <span class="faq-icon-toggle">+</span>
-                    </div>
-                    <div class="faq-body">
-                        Las condiciones de envío, plazos de despacho y canales oficiales de atención por WhatsApp y transferencia se encuentran en actualización y serán publicados únicamente cuando estén confirmados.
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-header" onclick="toggleFaq(this)">
-                        <div class="faq-title">
-                            ¿Qué información incluye cada producto del catálogo?
-                        </div>
-                        <span class="faq-icon-toggle">+</span>
-                    </div>
-                    <div class="faq-body">
-                        En cada ficha técnica podés consultar sabores disponibles, tamaño de porción, tabla nutricional declarada y recomendaciones generales de uso correspondientes al catálogo publicado.
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-header" onclick="toggleFaq(this)">
-                        <div class="faq-title">
-                            ¿Cómo se utilizan habitualmente proteína, creatina y pre-entreno?
-                        </div>
-                        <span class="faq-icon-toggle">+</span>
-                    </div>
-                    <div class="faq-body">
-                        <strong>Proteína Whey:</strong> 1 scoop (30g) post-entreno o entre comidas con 200-250ml de agua o leche fría. <strong>Creatina Monohidrato:</strong> 1 scoop raso (5g) al día de forma continua. <strong>Pre-entreno:</strong> seguir siempre la porción recomendada indicada en el envase de cada fórmula antes de entrenar.
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Garantía comercial oculta temporalmente hasta validación de condiciones -->
+  </section>
+  <section class="wrap faq" id="ayuda">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+     <details><summary>¿Cómo comparo las dos creatinas?</summary><p>Ambas vienen en envases de 300 g y rinden 60 porciones. En el <button class="link" data-dialog="compare">comparador</button> podés ver el precio por porción de cada una.</p></details>
+     <details><summary>¿En qué moneda están los precios?</summary><p>Todos los precios están en pesos argentinos (ARS). El precio tachado corresponde al de lista. El carrito ya incluye los descuentos.</p></details>
+     <details><summary>¿Dónde encuentro mis favoritos?</summary><p>Tocá el corazón del producto para guardarlo y abrí <button class="link" data-dialog="saved">Favoritos</button> en la barra superior. Se guardan en este navegador.</p></details>
+     <details><summary>¿Puedo hacer un pedido?</summary><p>Esta tienda está en modo de prueba. Podés armar un carrito y revisar el total. Los pedidos y pagos están deshabilitados.</p></details>
     </div>
-
-    <!-- ========================================== -->
-    <!-- 11. FOOTER                                 -->
-    <!-- ========================================== -->
-    <footer>
-        <p>&copy; 2026 Tofeprot Argentina · Suplementación Deportiva.</p>
-        <div>
-            <p class="footer-safe-note">Modo Consulta activo · Canales de compra y contacto en actualización.</p>
-        </div>
-    </footer>
-
-    <!-- ========================================== -->
-    <!-- 13. MODAL CARRITO (MODO CONSULTA)          -->
-    <!-- ========================================== -->
-    <div id="cartBackdrop" class="cart-backdrop" onclick="toggleCart()"></div>
-    <div id="cartModal" class="cart-modal" aria-label="Lista de consulta de suplementos">
-        <div class="cart-header">
-            <div class="drawer-brand">
-                <span class="drawer-brand-title" id="cartHeaderTitle">LISTA DE CONSULTA</span>
-                <span class="drawer-brand-sub" id="cartHeaderCountSub">0 productos</span>
-            </div>
-            <button type="button" class="nav-drawer-close" onclick="toggleCart()" aria-label="Cerrar carrito">✕</button>
-        </div>
-
-        <!-- PASO 1: CONSULTA DE PRODUCTOS SELECCIONADOS -->
-        <div id="cartStep1Review" class="cart-step-pane">
-            <div class="safe-mode-banner safe-mode-banner-compact" role="status">
-                <span class="safe-mode-pill">MODO CONSULTA</span>
-                <p>Los pedidos online están temporalmente pausados mientras actualizamos nuestros canales de compra.</p>
-            </div>
-
-            <div class="cart-items" id="cartItems"><div class="empty-cart">Aún no hay suplementos</div></div>
-
-            <!-- CONTENEDOR BUNDLE DESACTIVADO EN SAFE MODE -->
-            <div id="cartBundleContainer" class="cart-bundle-container" style="display: none;"></div>
-
-            <div class="cart-footer">
-                <div class="cart-savings-row" id="cartSavingsRow" style="display: none;">
-                    <span id="cartSavingsLabel">Promoción:</span>
-                    <span id="cartSavingsAmount">-$0</span>
-                </div>
-
-                <div class="cart-savings-row cart-raffle-row" id="cartRaffleRow" style="display: none;">
-                    <span id="cartRaffleLabel">Beneficio:</span>
-                    <span id="cartRaffleAmount">Pausado</span>
-                </div>
-
-                <div class="cart-total"><span>Total Estimado (Consulta):</span> <span id="cartTotal">$0</span></div>
-                <button type="button" class="checkout-btn safe-mode-cta-disabled" id="cartContinueBtn" onclick="goToCartPaymentStep()" aria-disabled="true">Pedidos Online Pausados</button>
-            </div>
-        </div>
-
-        <!-- PASO 2: PAUSADO EN SAFE MODE -->
-        <div id="cartStep2Payment" class="cart-step-pane" style="display: none;">
-            <div class="cart-payment-step-body">
-                <button type="button" class="cart-back-btn" onclick="goToCartReviewStep()">
-                    ← Volver a la lista de consulta
-                </button>
-                <div class="safe-mode-card" role="status">
-                    <span class="safe-mode-pill">CHECKOUT EN PAUSA</span>
-                    <p>Los pedidos online están temporalmente pausados mientras actualizamos nuestros canales de compra.</p>
-                </div>
-            </div>
-            <div class="cart-footer">
-                <div class="cart-total"><span>Total Estimado:</span> <span id="cartPaymentFooterTotal">$0</span></div>
-                <button type="button" class="checkout-btn safe-mode-cta-disabled" disabled aria-disabled="true">Checkout Desactivado</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ========================================== -->
-    <!-- 14. MODAL AUTENTICACIÓN (PAUSA SAFE MODE)  -->
-    <!-- ========================================== -->
-    <div id="authModal" class="modal">
-        <div class="modal-content">
-            <button type="button" class="nav-drawer-close" onclick="toggleAuthModal()" aria-label="Cerrar">✕</button>
-            <div class="safe-mode-modal-box" role="status">
-                <span class="safe-mode-pill">AUTENTICACIÓN EN ACTUALIZACIÓN</span>
-                <h2 style="color: var(--text-main); margin: 0.75rem 0 0.75rem; font-family: 'Russo One', sans-serif;">Cuentas Próximamente</h2>
-                <p style="color: var(--text-muted); line-height: 1.55; margin-bottom: 1.25rem;">
-                    Las cuentas de usuario estarán disponibles cuando se implemente autenticación real del lado servidor. Por seguridad, no solicitamos ni almacenamos contraseñas en este momento.
-                </p>
-                <button type="button" class="submit-btn" onclick="toggleAuthModal()">Entendido</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ========================================== -->
-    <!-- 15. MODAL FICHA TÉCNICA Y NUTRICIONAL      -->
-    <!-- ========================================== -->
-    <div id="productBackdrop" class="modal-backdrop" onclick="closeProductModal()"></div>
-    <div id="productModal" class="product-modal-dialog">
-        <div class="product-modal-header">
-            <div class="product-modal-title-wrap">
-                <span class="product-modal-badge" id="pmBadge">FÓRMULA PURA</span>
-                <h2 id="pmTitle" class="product-modal-title">Proteína Whey 1kg</h2>
-            </div>
-            <button type="button" class="nav-drawer-close" onclick="closeProductModal()" aria-label="Cerrar">✕</button>
-        </div>
-        <div class="product-modal-body" id="pmBody">
-            <!-- Rellenado dinámicamente por JS -->
-        </div>
-    </div>
-
-    <!-- ========================================== -->
-    <!-- 16. MODAL DATOS Y CONTACTO (SAFE MODE)     -->
-    <!-- ========================================== -->
-    <div id="transferBackdrop" class="modal-backdrop" onclick="closeTransferModal()"></div>
-    <div id="transferModal" class="transfer-modal-dialog" aria-label="Estado de datos bancarios y contacto">
-        <div class="transfer-modal-header">
-            <h3 style="font-family: var(--font-heading, 'Russo One', sans-serif);">Contacto y Datos Bancarios</h3>
-            <button type="button" class="nav-drawer-close" onclick="closeTransferModal()" aria-label="Cerrar">✕</button>
-        </div>
-        <div class="transfer-modal-body">
-            <div class="safe-mode-card" role="status">
-                <span class="safe-mode-pill">CANALES EN ACTUALIZACIÓN</span>
-                <p style="color: var(--text-main); font-weight: 600; margin: 0.75rem 0 0.5rem;">
-                    Los datos de transferencia bancaria y los canales oficiales de contacto se encuentran en actualización.
-                </p>
-                <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5; margin: 0;">
-                    Los pedidos online están temporalmente pausados mientras actualizamos nuestros canales de compra. Una vez confirmados los datos comerciales oficiales, volverán a publicarse aquí.
-                </p>
-            </div>
-
-            <button type="button" class="submit-btn" style="width: 100%; margin-top: 1.2rem;" onclick="closeTransferModal()">
-                Entendido
-            </button>
-        </div>
-    </div>
-
-    <!-- ========================================== -->
-    <!-- 17. BOTÓN FLOTANTE CONTACTO (SAFE MODE)    -->
-    <!-- ========================================== -->
-    <button type="button" class="floating-wa-btn is-paused" onclick="openTransferModal()" title="Canales de contacto en actualización" aria-label="Canales de contacto en actualización">
-        <span class="wa-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.609.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
-        </span>
-    </button>
-
-    <!-- ARCHIVO JS MODULAR -->
-    <script src="js/app.js?v=7.0" defer></script>
+  </section>
+</main>
+<footer><div class="wrap">
+<a class="brand" href="#inicio" aria-label="Tofeprot, volver arriba"><img src="assets/02-impulso.svg" width="686" height="104" alt="TOFEPROT"></a>
+<small>Precios en ARS · Tienda de prueba</small>
+<a class="toTop" href="#inicio">Volver arriba <svg><use href="#arrow"/></svg></a>
+</div></footer>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<noscript>Activá JavaScript para ver los productos de la tienda.</noscript>
 </body>
 </html>
